@@ -1,6 +1,13 @@
 Welcome to the helloSpringBoot wiki!
 
-# 스크린샷
+# 포스트맨 스크린샷
+## 초반 Get full list of products => 이미 10개의 product data가 들어가있음
+![image](https://user-images.githubusercontent.com/56016350/84876153-e081c880-b0c1-11ea-98f0-51abdddc3c61.png)
+![image](https://user-images.githubusercontent.com/56016350/84876267-ff805a80-b0c1-11ea-8ffb-48fa1f323103.png)
+![image](https://user-images.githubusercontent.com/56016350/84876337-1161fd80-b0c2-11ea-90bf-6ddd8994966f.png)
+
+
+
 
 
 # actuator 캡쳐

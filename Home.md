@@ -15,7 +15,10 @@
 ![image](https://user-images.githubusercontent.com/56016350/84877258-3b67ef80-b0c3-11ea-8a46-e08e550bfb26.png)
 ![image](https://user-images.githubusercontent.com/56016350/84877276-41f66700-b0c3-11ea-800f-22707723568d.png)
 
-## modify values of product with id=N
+## modify values of product with id=9
+![image](https://user-images.githubusercontent.com/56016350/84909814-17230780-b0f1-11ea-83b4-99ee7c2fd5f3.png)
+### id 9 변경확인
+![image](https://user-images.githubusercontent.com/56016350/84909918-391c8a00-b0f1-11ea-9c1f-011ab89cae2b.png)
 
 ## create new product
 
